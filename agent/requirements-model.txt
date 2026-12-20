@@ -1,0 +1,4 @@
+transformers==4.57.3
+accelerate==1.16.0
+bitsandbytes==0.51.0
+peft==0.18.0

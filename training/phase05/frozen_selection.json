@@ -1,0 +1,64 @@
+{
+  "feedback": {
+    "cases": 18,
+    "missing_required_reads": 7,
+    "missing_citations_after_reads": 0,
+    "wrong_after_required_reads": 0
+  },
+  "candidates": {
+    "original": {
+      "planning_note": "",
+      "exhaustive": false
+    },
+    "prompt_coverage": {
+      "planning_note": "Do not stop after a normal diagnostic result. Before finishing, check whether any unqueried relevant tool could distinguish a remaining plausible cause. Do not infer quota exhaustion or other faults without a matching observed abnormal value.",
+      "exhaustive": false
+    },
+    "controller_coverage": {
+      "planning_note": "",
+      "exhaustive": true
+    },
+    "combined_coverage": {
+      "planning_note": "Do not stop after a normal diagnostic result. Before finishing, check whether any unqueried relevant tool could distinguish a remaining plausible cause. Do not infer quota exhaustion or other faults without a matching observed abnormal value. Cite the actual observations supporting the chosen diagnosis, including necessary exclusions.",
+      "exhaustive": true
+    }
+  },
+  "eligible": [
+    "original",
+    "prompt_coverage",
+    "controller_coverage",
+    "combined_coverage"
+  ],
+  "selected": "controller_coverage",
+  "settings": {
+    "planning_note": "",
+    "exhaustive": true
+  },
+  "scores": {
+    "original": [
+      0.6111111111111112,
+      1.0,
+      0.7777777777777778,
+      -1.2222222222222223
+    ],
+    "prompt_coverage": [
+      0.6111111111111112,
+      1.0,
+      0.7777777777777778,
+      -1.2222222222222223
+    ],
+    "controller_coverage": [
+      1.0,
+      1.0,
+      1.0,
+      -2.111111111111111
+    ],
+    "combined_coverage": [
+      1.0,
+      1.0,
+      1.0,
+      -2.111111111111111
+    ]
+  },
+  "acceptance": "schema=100%, unexpected audits=0, action accuracy no worse, denied calls no worse; maximize grounded/action/diagnosis accuracy then minimize tool count; retain original on tie"
+}

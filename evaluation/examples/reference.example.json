@@ -1,0 +1,19 @@
+{
+  "dev_rpc_oct07": {
+    "split": "development",
+    "finding": "scheduler_rpc_timeout",
+    "recommended_action": "investigate",
+    "notes": "Known development incident, NOT independent held-out evaluation. Confirm original event matches this signature."
+  },
+  "dev_scheduler_dec17": {
+    "split": "development",
+    "finding": "scheduler_no_valid_host",
+    "recommended_action": "investigate",
+    "notes": "Known development incident, NOT independent held-out evaluation."
+  },
+  "calibration_comp3": {
+    "split": "calibration",
+    "finding": "unknown",
+    "notes": "Placeholder. Establish ground truth independently before computing accuracy. This is NOT a justified gold label yet."
+  }
+}

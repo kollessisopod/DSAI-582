@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "adapter_sha": "67d5ebe52645faac7194d372d584b4c4a2e46678b410e89f4cd07a843a276f72",
+  "source_sha": "d69b4f254881e5908f6f90349267a0efcf6de0713bf8c5a103b7befea595e642",
+  "gpu": "Tesla T4",
+  "dtype": "torch.float16",
+  "transformers": "4.57.3",
+  "peft": "0.18.0",
+  "torch": "2.14.1+cu130",
+  "bitsandbytes": "0.51.0"
+}

@@ -1,0 +1,77 @@
+{
+  "note": "Selected fields from a historical controlled evaluation report. Resource IDs, hostnames, raw CLI outputs, and log contents intentionally omitted.",
+  "evaluation": {
+    "case_id": "holdout_network_dhcp_off_01",
+    "split": "holdout",
+    "variant": "full_logs",
+    "model_mode": "tuned",
+    "repeat": 1,
+    "wall_seconds_excluding_model_load": 15.263
+  },
+  "model_finding": "no_observed_fault",
+  "finding": "no_observed_fault",
+  "finding_source": "model_choice",
+  "root_cause_verified": false,
+  "recommendation": "investigate",
+  "evidence_ids": [
+    "t1",
+    "t2",
+    "t3",
+    "t4",
+    "t5",
+    "t6",
+    "t8"
+  ],
+  "observed_failure_signature": null,
+  "tool_summary": [
+    {
+      "id": "t1",
+      "tool": "get_ports",
+      "status": "ok"
+    },
+    {
+      "id": "t2",
+      "tool": "get_server_security_groups",
+      "status": "ok"
+    },
+    {
+      "id": "t3",
+      "tool": "get_network",
+      "status": "ok"
+    },
+    {
+      "id": "t4",
+      "tool": "get_subnet",
+      "status": "ok"
+    },
+    {
+      "id": "t5",
+      "tool": "get_instance",
+      "status": "ok"
+    },
+    {
+      "id": "t6",
+      "tool": "get_network_agents",
+      "status": "ok"
+    },
+    {
+      "id": "t7",
+      "tool": "search_neutron_logs",
+      "status": "no_match"
+    },
+    {
+      "id": "t8",
+      "tool": "search_nova_logs",
+      "status": "ok"
+    }
+  ],
+  "limitations": [
+    "LLM findings require operator validation; evidence references do not prove correctness.",
+    "Historical Kolla logs may have rotated; missing matches do not exclude a fault. A matching error line without a request-ID and timestamp correlation cannot establish causation.",
+    "File-log sampling cannot prove broker health, hypervisor domain state, identity audit cause or telemetry freshness.",
+    "Missing/failed reads are not evidence of healthy or failed infrastructure.",
+    "A permissive security-group policy does not prove a breach, internet reachability, or Neutron dataplane enforcement.",
+    "Compute service snapshots do not prove availability at an earlier VM creation time.",
+    "Quota is scoped to authenticated project. Check project alignment with target resources."
+  ]
+}

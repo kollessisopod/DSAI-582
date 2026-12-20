@@ -1,0 +1,6 @@
+# Model inference (CUDA-compatible PyTorch must be installed separately)
+transformers==4.57.3
+accelerate==1.16.0
+bitsandbytes==0.51.0
+peft==0.18.0
+# A compatible OpenStack CLI executable must be on PATH for live inference.

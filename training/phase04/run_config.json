@@ -1,0 +1,22 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "gpu": "Tesla T4",
+  "dtype": "torch.float16",
+  "torch": "2.14.1+cu130",
+  "transformers": "4.57.3",
+  "peft": "0.18.0",
+  "bitsandbytes": "0.51.0",
+  "epochs": 2,
+  "grad_accum": 4,
+  "lr": 0.0001,
+  "seed": 42,
+  "rank": 16,
+  "alpha": 32,
+  "targets": [
+    "q_proj",
+    "v_proj"
+  ],
+  "source_sha": "bbb4c61a6111c49bca8227f403b83bd60eda0e05ac61b890aa07f69946068f3e",
+  "split": "dev"
+}

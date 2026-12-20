@@ -1,0 +1,33 @@
+# Virtual environments and Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+# Credentials and tokens
+.env
+.env.*
+!.env.example
+clouds.yaml
+secure.yaml
+*-openrc.sh
+admin-openrc.sh
+*.pem
+*.key
+id_rsa*
+# Model files too large for ordinary Git (publish adapter separately)
+*.safetensors
+*.bin
+*.pt
+*.pth
+checkpoint-*/
+# Raw cloud artifacts (use redacted examples/aggregates)
+*.tar.gz
+ground_truth/
+results_base/
+results_tuned/
+batch3_state.json
+*.log
+logs/
+tmp/

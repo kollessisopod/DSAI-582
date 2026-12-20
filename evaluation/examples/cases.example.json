@@ -1,0 +1,23 @@
+[
+  {
+    "id": "dev_rpc_oct07",
+    "split": "development",
+    "domain": "rpc",
+    "server": "b006756b-16b0-4c01-a346-49adabc5fe53",
+    "incident": "An earlier VM provisioning operation failed. Investigate the recorded failure and return the most specific observation supported by current APIs and retained logs. Do not modify resources."
+  },
+  {
+    "id": "dev_scheduler_dec17",
+    "split": "development",
+    "domain": "lifecycle",
+    "server": "a66410af-7879-419a-9807-18d695a24e83",
+    "incident": "A test VM could not finish provisioning. Determine the failed operation and the supporting evidence. Differentiate current service status from the original incident time. Do not remediate."
+  },
+  {
+    "id": "calibration_comp3",
+    "split": "calibration",
+    "domain": "lifecycle",
+    "server": "9a4978c0-d72b-424b-87a6-4a7982147fa9",
+    "incident": "Investigate this VM's current operational condition. Report a supported finding, or uncertainty when available observations are insufficient. Do not modify infrastructure."
+  }
+]

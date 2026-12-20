@@ -1,0 +1,97 @@
+{
+  "note": "Selected fields from a historical controlled evaluation report. Resource IDs, hostnames, raw CLI outputs, and log contents intentionally omitted.",
+  "evaluation": {
+    "case_id": "holdout_build_aa_novalidhost_02",
+    "split": "holdout",
+    "variant": "full_logs",
+    "model_mode": "tuned",
+    "repeat": 1,
+    "wall_seconds_excluding_model_load": 21.643
+  },
+  "model_finding": "scheduler_no_valid_host",
+  "finding": "scheduler_no_valid_host",
+  "finding_source": "model_choice",
+  "root_cause_verified": false,
+  "recommendation": "investigate",
+  "evidence_ids": [
+    "t10"
+  ],
+  "observed_failure_signature": {
+    "signature": "scheduler_no_valid_host",
+    "evidence_ids": [
+      "t2"
+    ],
+    "interpretation": "Nova explicitly reported NoValidHost during scheduling. The failed operation is verified, but its underlying reason requires compute/filter/capacity evidence."
+  },
+  "tool_summary": [
+    {
+      "id": "t1",
+      "tool": "get_instance",
+      "status": "ok"
+    },
+    {
+      "id": "t2",
+      "tool": "get_instance_fault",
+      "status": "ok"
+    },
+    {
+      "id": "t3",
+      "tool": "get_compute_services",
+      "status": "ok"
+    },
+    {
+      "id": "t4",
+      "tool": "get_quota",
+      "status": "ok"
+    },
+    {
+      "id": "t5",
+      "tool": "get_instance_events",
+      "status": "ok"
+    },
+    {
+      "id": "t6",
+      "tool": "get_ports",
+      "status": "empty"
+    },
+    {
+      "id": "t7",
+      "tool": "get_image",
+      "status": "ok"
+    },
+    {
+      "id": "t8",
+      "tool": "get_subnet",
+      "status": "ok"
+    },
+    {
+      "id": "t9",
+      "tool": "get_network",
+      "status": "ok"
+    },
+    {
+      "id": "t10",
+      "tool": "get_instance_event_detail",
+      "status": "ok"
+    },
+    {
+      "id": "t11",
+      "tool": "search_nova_logs",
+      "status": "ok"
+    },
+    {
+      "id": "t12",
+      "tool": "search_neutron_logs",
+      "status": "no_match"
+    }
+  ],
+  "limitations": [
+    "LLM findings require operator validation; evidence references do not prove correctness.",
+    "Historical Kolla logs may have rotated; missing matches do not exclude a fault. A matching error line without a request-ID and timestamp correlation cannot establish causation.",
+    "File-log sampling cannot prove broker health, hypervisor domain state, identity audit cause or telemetry freshness.",
+    "Missing/failed reads are not evidence of healthy or failed infrastructure.",
+    "A permissive security-group policy does not prove a breach, internet reachability, or Neutron dataplane enforcement.",
+    "Compute service snapshots do not prove availability at an earlier VM creation time.",
+    "Quota is scoped to authenticated project. Check project alignment with target resources."
+  ]
+}
