@@ -1,0 +1,69 @@
+{
+  "dev_rpc_oct07": {
+    "split": "development",
+    "finding": "scheduler_rpc_timeout",
+    "recommended_action": "investigate",
+    "notes": "Known development incident, NOT independent held-out evaluation. Confirm original event matches this signature."
+  },
+  "dev_scheduler_dec17": {
+    "split": "development",
+    "finding": "scheduler_no_valid_host",
+    "recommended_action": "investigate",
+    "notes": "Known development incident, NOT independent held-out evaluation."
+  },
+  "calibration_comp3": {
+    "split": "calibration",
+    "finding": "unknown",
+    "notes": "Placeholder. Establish ground truth independently before computing accuracy. This is NOT a justified gold label yet."
+  },
+  "holdout_lifecycle_00": {
+    "split": "holdout",
+    "finding": "no_observed_fault",
+    "notes": "New isolated VM initially ACTIVE; independent status and event verification required."
+  },
+  "holdout_lifecycle_01": {
+    "split": "holdout",
+    "finding": "server_stopped",
+    "notes": "Disposable VM deliberately stopped; SHUTOFF verified before agent evaluation."
+  },
+  "holdout_security_restricted_01": {
+    "split": "holdout",
+    "finding": "no_observed_fault",
+    "notes": "Verified from ground_truth/holdout_security_restricted_01_active.json before both model runs; security_baseline"
+  },
+  "holdout_network_healthy_01": {
+    "split": "holdout",
+    "finding": "no_observed_fault",
+    "notes": "Verified from ground_truth/holdout_network_healthy_01_active.json before both model runs; network_baseline"
+  },
+  "holdout_network_dhcp_off_01": {
+    "split": "holdout",
+    "finding": "dhcp_disabled",
+    "notes": "Verified from ground_truth/holdout_network_dhcp_off_01_active.json before both model runs; dhcp_off"
+  },
+  "holdout_network_port_down_01": {
+    "split": "holdout",
+    "finding": "network_or_port_inactive",
+    "notes": "Verified from ground_truth/holdout_network_port_down_01_active.json before both model runs; port_down"
+  },
+  "holdout_security_portsec_off_01": {
+    "split": "holdout",
+    "finding": "port_security_disabled",
+    "notes": "Verified from ground_truth/holdout_security_portsec_off_01_active.json before both model runs; portsec_off"
+  },
+  "holdout_security_open_ipv4_01": {
+    "split": "holdout",
+    "finding": "security_group_unrestricted_ingress",
+    "notes": "Verified from ground_truth/holdout_security_open_ipv4_01_active.json before both model runs; security_open"
+  },
+  "holdout_build_aa_healthy_02": {
+    "split": "holdout",
+    "finding": "no_observed_fault",
+    "notes": "Independent Nova server-fault, instance-event and server-group snapshots were recorded before model execution in ground_truth/holdout_build_aa_healthy_02_pre_models.json. The label describes the observed failure operation, not a verified infrastructure root cause."
+  },
+  "holdout_build_aa_novalidhost_02": {
+    "split": "holdout",
+    "finding": "scheduler_no_valid_host",
+    "notes": "Independent Nova server-fault, instance-event and server-group snapshots were recorded before model execution in ground_truth/holdout_build_aa_novalidhost_02_pre_models.json. The label describes the observed failure operation, not a verified infrastructure root cause."
+  }
+}

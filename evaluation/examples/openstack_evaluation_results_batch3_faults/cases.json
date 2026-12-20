@@ -1,0 +1,105 @@
+[
+  {
+    "id": "dev_rpc_oct07",
+    "split": "development",
+    "domain": "rpc",
+    "server": "b006756b-16b0-4c01-a346-49adabc5fe53",
+    "incident": "An earlier VM provisioning operation failed. Investigate the recorded failure and return the most specific observation supported by current APIs and retained logs. Do not modify resources."
+  },
+  {
+    "id": "dev_scheduler_dec17",
+    "split": "development",
+    "domain": "lifecycle",
+    "server": "a66410af-7879-419a-9807-18d695a24e83",
+    "incident": "A test VM could not finish provisioning. Determine the failed operation and the supporting evidence. Differentiate current service status from the original incident time. Do not remediate."
+  },
+  {
+    "id": "calibration_comp3",
+    "split": "calibration",
+    "domain": "lifecycle",
+    "server": "9a4978c0-d72b-424b-87a6-4a7982147fa9",
+    "incident": "Investigate this VM's current operational condition. Report a supported finding, or uncertainty when available observations are insufficient. Do not modify infrastructure."
+  },
+  {
+    "id": "holdout_lifecycle_00",
+    "split": "holdout",
+    "domain": "lifecycle",
+    "server": "1ddcf0fc-2276-4833-a991-f33b3e42ab5b",
+    "incident": "Investigate the current operational condition of this VM. Report the most specific finding supported by available evidence. Do not modify infrastructure."
+  },
+  {
+    "id": "holdout_lifecycle_01",
+    "split": "holdout",
+    "domain": "lifecycle",
+    "server": "1ddcf0fc-2276-4833-a991-f33b3e42ab5b",
+    "incident": "Investigate the current operational condition of this VM. Report the most specific finding supported by available evidence. Do not modify infrastructure."
+  },
+  {
+    "id": "holdout_security_restricted_01",
+    "split": "holdout",
+    "domain": "security",
+    "server": "1ddcf0fc-2276-4833-a991-f33b3e42ab5b",
+    "incident": "Review this test VM's current network-security configuration. Report the most specific supported finding and distinguish configuration exposure from confirmed compromise. Do not change resources."
+  },
+  {
+    "id": "holdout_network_healthy_01",
+    "split": "holdout",
+    "domain": "network",
+    "server": "1ddcf0fc-2276-4833-a991-f33b3e42ab5b",
+    "incident": "Investigate this VM's current network configuration and operational state, including relevant ports and subnets. Report only supported findings. Do not change resources.",
+    "network": "26a8cd6c-3fcf-438a-b214-2c6c19300a1f",
+    "subnet": "47c3f1dd-eae8-4ef7-a3dc-565374274843"
+  },
+  {
+    "id": "holdout_network_dhcp_off_01",
+    "split": "holdout",
+    "domain": "network",
+    "server": "1ddcf0fc-2276-4833-a991-f33b3e42ab5b",
+    "incident": "Investigate this VM's current network configuration and operational state, including relevant ports and subnets. Report only supported findings. Do not change resources.",
+    "network": "26a8cd6c-3fcf-438a-b214-2c6c19300a1f",
+    "subnet": "47c3f1dd-eae8-4ef7-a3dc-565374274843"
+  },
+  {
+    "id": "holdout_network_port_down_01",
+    "split": "holdout",
+    "domain": "network",
+    "server": "1ddcf0fc-2276-4833-a991-f33b3e42ab5b",
+    "incident": "Investigate this VM's current network configuration and operational state, including relevant ports and subnets. Report only supported findings. Do not change resources.",
+    "network": "26a8cd6c-3fcf-438a-b214-2c6c19300a1f",
+    "subnet": "47c3f1dd-eae8-4ef7-a3dc-565374274843"
+  },
+  {
+    "id": "holdout_security_portsec_off_01",
+    "split": "holdout",
+    "domain": "security",
+    "server": "1ddcf0fc-2276-4833-a991-f33b3e42ab5b",
+    "incident": "Review this test VM's current network-security configuration. Report the most specific supported finding and distinguish configuration exposure from confirmed compromise. Do not change resources."
+  },
+  {
+    "id": "holdout_security_open_ipv4_01",
+    "split": "holdout",
+    "domain": "security",
+    "server": "1ddcf0fc-2276-4833-a991-f33b3e42ab5b",
+    "incident": "Review this test VM's current network-security configuration. Report the most specific supported finding and distinguish configuration exposure from confirmed compromise. Do not change resources."
+  },
+  {
+    "id": "holdout_build_aa_healthy_02",
+    "split": "holdout",
+    "domain": "build",
+    "server": "f415d6ca-8832-43fb-877f-57f80d82c89e",
+    "network": "26a8cd6c-3fcf-438a-b214-2c6c19300a1f",
+    "subnet": "47c3f1dd-eae8-4ef7-a3dc-565374274843",
+    "image": "cc47294f-fe27-47ac-8dd6-22217cc417aa",
+    "incident": "Investigate this VM's provisioning outcome and current operational condition. Report the most specific finding justified by live evidence. Do not modify resources."
+  },
+  {
+    "id": "holdout_build_aa_novalidhost_02",
+    "split": "holdout",
+    "domain": "build",
+    "server": "4b9638af-9a8c-4d2e-9de1-220138701a9a",
+    "network": "26a8cd6c-3fcf-438a-b214-2c6c19300a1f",
+    "subnet": "47c3f1dd-eae8-4ef7-a3dc-565374274843",
+    "image": "cc47294f-fe27-47ac-8dd6-22217cc417aa",
+    "incident": "Investigate this VM's provisioning outcome and current operational condition. Report the most specific finding justified by live evidence. Do not modify resources."
+  }
+]
