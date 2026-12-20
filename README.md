@@ -83,4 +83,4 @@ methodological caveats and `evaluation/figures/` for charts.
 
 ## Paper
 
-`paper/OpenStack_Agent_IEEE_Article.pdf` is the six-page IEEE-style draft.
+`paper/Agentic_Ai.pdf`.
